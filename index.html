@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101d30">
+<title>Electrical Master | الموسوعة الكهربائية</title>
+<style>
+:root{--bg:#0b1422;--panel:#14243a;--panel2:#1b304a;--line:#2a4562;--text:#edf5ff;--muted:#a7bdd3;--cyan:#55c7ff;--green:#68e0ad;--orange:#ffbc72;--purple:#c7a5ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#172b43,#0b1422 55%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+header{padding:22px max(16px,4vw);border-bottom:1px solid var(--line);background:#101d30dd;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.head{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{display:flex;align-items:center;gap:12px}.bolt{background:#243d59;color:#ffcf58;border-radius:15px;padding:12px;font-size:25px}.brand h1{font-size:clamp(19px,3vw,28px);margin:0;letter-spacing:.5px}.brand p{margin:4px 0 0;color:var(--muted);font-size:13px}.search{max-width:1200px;margin:16px auto 0;display:flex;gap:9px}.search input{flex:1}
+main{max-width:1200px;margin:24px auto;padding:0 16px 50px}.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:20px}.tab{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:14px 10px;border-radius:14px;font-weight:700;cursor:pointer;transition:.2s}.tab.active,.tab:hover{border-color:var(--cyan);background:#203c59}.tab span{display:block;font-size:23px;margin-bottom:5px}
+.hero{border:1px solid var(--line);background:linear-gradient(130deg,#1c3652,#14243a);padding:22px;border-radius:20px;margin-bottom:18px}.hero h2{margin:0 0 8px}.hero p{color:var(--muted);margin:0;line-height:1.7}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:13px}.card{border:1px solid var(--line);background:linear-gradient(160deg,var(--panel2),var(--panel));border-radius:17px;padding:17px;cursor:pointer;transition:transform .15s,border .15s;min-height:135px}.card:hover{transform:translateY(-2px);border-color:var(--cyan)}.card .ico{font-size:27px}.card h3{margin:8px 0 5px;font-size:17px}.card p{color:var(--muted);font-size:13px;margin:0;line-height:1.6}.badge{display:inline-block;background:#203b52;border:1px solid #34546d;color:#cce8ff;padding:4px 8px;border-radius:9px;font-size:11px;margin-top:10px}
+.section-title{display:flex;align-items:center;justify-content:space-between;margin:18px 0 12px}.section-title h2{font-size:20px;margin:0}button,input,select{font:inherit}button{cursor:pointer}input,select{width:100%;background:#0d1a2a;color:var(--text);border:1px solid var(--line);border-radius:11px;padding:11px;outline:none}input:focus,select:focus{border-color:var(--cyan)}.btn{background:#24506f;border:1px solid #397293;color:white;padding:10px 14px;border-radius:11px;font-weight:700}.btn.secondary{background:#17283d;border-color:var(--line)}.btn.danger{background:#66393b}.hidden{display:none!important}
+.calcbox,.builder{border:1px solid var(--line);background:var(--panel);border-radius:17px;padding:18px;margin-top:15px}.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.field label{display:block;color:var(--muted);font-size:13px;margin-bottom:6px}.result{margin-top:14px;padding:14px;border-radius:12px;background:#1e493d;border:1px solid #38775e;color:#d7ffec;font-weight:700;line-height:1.8}.warning{background:#4a3c28;border:1px solid #82633b;color:#ffdfb4;padding:12px;border-radius:12px;font-size:13px;line-height:1.7;margin-top:12px}
+.listrow{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:11px 2px}.listrow:last-child{border-bottom:0}.small{font-size:13px;color:var(--muted)}
+.modal{position:fixed;inset:0;background:#0009;display:none;z-index:10;align-items:center;justify-content:center;padding:16px}.modal.open{display:flex}.modalbox{width:min(850px,100%);max-height:90vh;overflow:auto;background:#122238;border:1px solid #34516d;border-radius:20px;padding:22px;box-shadow:0 20px 70px #0008}.modalhead{display:flex;justify-content:space-between;gap:12px;align-items:center}.modalhead h2{margin:0}.close{border:1px solid var(--line);background:#20334a;color:white;border-radius:10px;padding:8px 12px}.modalbox p,.modalbox li{line-height:1.8;color:#d5e5f5}.modalbox h3{margin-top:22px}.modalbox ul{padding-right:22px}.componentlist{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}.component{background:#213a53;border:1px solid #355571;padding:10px;border-radius:11px}
+footer{text-align:center;color:#7894ad;font-size:12px;padding:20px;border-top:1px solid var(--line)}
+@media(min-width:850px){.tabs{grid-template-columns:repeat(6,minmax(0,1fr))}}@media(max-width:500px){.head{align-items:flex-start}.brand p{font-size:11px}.tabs{grid-template-columns:repeat(2,1fr)}.modalbox{padding:16px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="head">
+  <div class="brand"><div class="bolt">⚡</div><div><h1>ELECTRICAL MASTER</h1><p>الموسوعة الكهربائية الصناعية التفاعلية</p></div></div>
+ </div>
+ <div class="search"><input id="search" placeholder="🔎 ابحث عن دائرة، PLC، محرك، حساس أو حساب..." oninput="searchItems()"><button class="btn secondary" onclick="clearSearch()">مسح</button></div>
+</header>
+<main>
+ <div class="tabs" id="tabs">
+  <button class="tab active" data-view="circuits" onclick="showView('circuits')"><span>🔌</span>الدوائر</button>
+  <button class="tab" data-view="plc" onclick="showView('plc')"><span>🧠</span>PLC</button>
+  <button class="tab" data-view="motors" onclick="showView('motors')"><span>⚙️</span>المحركات</button>
+  <button class="tab" data-view="sensors" onclick="showView('sensors')"><span>📡</span>الحساسات</button>
+  <button class="tab" data-view="calculations" onclick="showView('calculations')"><span>🧮</span>الحسابات</button>
+  <button class="tab" data-view="builder" onclick="showView('builder')"><span>🧰</span>بناء تابلوه</button>
+ </div>
+ <div id="content"></div>
+</main>
+<footer>Electrical Master • مرجع تعليمي • تأكد من تطبيق معايير السلامة والتحقق من الحسابات قبل التنفيذ</footer>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modalbox"><div class="modalhead"><h2 id="modalTitle"></h2><button class="close" onclick="closeModal()">✕</button></div><div id="modalBody"></div></div></div>
+<script>
+const data={
+circuits:[
+["⚡","تشغيل مباشر DOL","دائرة تشغيل محرك بواسطة كونتاكتور وحماية Overload","مخطط دائرة القدرة والتحكم، كونتاكتور، قاطع، Overload، Start/Stop، تعشيق."],
+["🔁","Forward / Reverse","عكس اتجاه دوران المحرك","كونتاكتوران مع Interlock كهربائي وميكانيكي، أزرار اتجاه، حماية."],
+["⭐","Star-Delta","تشغيل محرك نجمة مثلث","كونتاكتور رئيسي ونجمة ومثلث، مؤقت، شروط اختيار المحرك."],
+["🎚️","VFD","التحكم بسرعة محرك","توصيل التغذية، المحرك، مداخل التحكم، إعدادات أساسية، إشارات السرعة."],
+["🟠","Soft Starter","تشغيل تدريجي","التوصيل، إعدادات بدء وإيقاف، الحماية، bypass عند الحاجة."],
+["💧","مضخة مع عوامة","تحكم مستوى خزان","حساس مستوى أو عوامة، تشغيل وإيقاف، حماية الجفاف."],
+["🔀","Interlock","التشابك الكهربائي","منع تشغيل حالتين متعارضتين، أمثلة صناعية."],
+["⏱️","Timer Control","تحكم زمني","مؤقتات ON-delay وOFF-delay وأمثلة."],
+["🚨","دوائر الحماية","حماية المحركات والأحمال","Overload، فقدان فاز، قصر، حماية جهد، اختيار وتنسيق."],
+["🔄","ATS","تحويل بين مصدرين","مبدأ التحويل بين مصادر الكهرباء، إشارات التحكم، التداخل والحماية."]
+],
+plc:[
+["🧠","مقدمة PLC","المكونات وطريقة عمل PLC","CPU، Power Supply، Digital وAnalog I/O، دورة المسح، أساسيات."],
+["🪜","Ladder Start/Stop","تشغيل وإيقاف محرك","منطق تعشيق، Input للأزرار، Output للكونتاكتور، ملاحظات السلامة."],
+["🔄","Motor Interlock","منع تشغيل محركين متعارضين","منطق interlock وfeedback وحالات الأعطال."],
+["💧","Pump Control","تحكم مضخة مستوى","حساسات مستوى، شروط التشغيل، حماية الجفاف، إنذار."],
+["📈","Analog 4-20mA","قراءة الإشارات التناظرية","القياس والتحويل إلى وحدات هندسية، scaling."],
+["🎚️","PLC + VFD","التحكم بمغير السرعة","Run command، speed reference، fault feedback."],
+["🏭","PLC Brands","الشركات والمنصات","Siemens، Schneider، Mitsubishi، Omron، Rockwell: ملاحظات ومراجع."]
+],
+motors:[
+["⚙️","محرك حثي ثلاثي","Three-phase induction motor","لوحة البيانات، السرعة، الأقطاب، slip، طرق التوصيل."],
+["🔌","محرك أحادي","Single-phase motor","أنواع المكثفات، طرق التشغيل، فحص الأعطال."],
+["🔋","DC Motor","محرك تيار مستمر","أنواع، التحكم، السرعة، العزم."],
+["🎯","Servo Motor","محرك سيرفو","المحرك والدرايف، feedback، تطبيقات."],
+["👣","Stepper Motor","محرك خطوة","خطوات، driver، تحديد الحركة."],
+["⚙️","Gear Motor","محرك مع مخفض","نسبة التخفيض، السرعة والعزم."],
+["🧾","Nameplate","قراءة لوحة بيانات المحرك","Voltage، Current، kW/HP، RPM، PF، efficiency، connection."]
+],
+sensors:[
+["📡","Inductive","حساس اقتراب معدني","مبدأ العمل، 2/3/4 wires، PNP/NPN، NO/NC، المسافة، توصيل PLC."],
+["🧲","Capacitive","حساس اقتراب سعوي","كشف مواد معدنية وغير معدنية، ضبط الحساسية، التطبيقات."],
+["🔦","Photoelectric","حساس ضوئي","Through-beam، retro-reflective، diffuse، توصيل."],
+["📏","Ultrasonic","حساس فوق صوتي","المسافة، كشف مستوى، نقاط القوة والقيود."],
+["🌡️","Temperature","حساس حرارة","PT100، RTD، Thermocouple، transmitter، wiring."],
+["💨","Pressure","حساس ضغط","4-20mA، 0-10V، pressure switch، PLC scaling."],
+["💧","Level","حساس مستوى","Float، capacitive، ultrasonic، level switch."],
+["🔄","Encoder","حساس سرعة وموضع","Incremental/absolute، pulses، اتجاه، RPM."],
+["🛑","Limit Switch","مفتاح نهاية حركة","NO/NC، الاستخدامات، توصيل دائرة تحكم."],
+["🌊","Flow Sensor","حساس تدفق","أنواع التدفق، pulses، analog، تطبيقات."],
+["📳","Vibration","حساس اهتزاز","مراقبة الاهتزاز، الإنذار، الاستخدامات."],
+["⚖️","Load Cell","حساس وزن","Strain gauge، transmitter، wiring، calibration."],
+["🧭","Hall Effect","حساس مغناطيسي","كشف المجال، قياس سرعة/موضع، تطبيقات."],
+["💦","Humidity","حساس رطوبة","قياس الرطوبة، إشارات، تطبيقات."],
+["🛡️","Safety Sensor","حساس سلامة","Light curtain، safety interlocks، مفاهيم السلامة."]
+]
+};
+let current="circuits";
+function showView(view){current=view;document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t.dataset.view===view));render()}
+function render(){
+ const c=document.getElementById("content");
+ if(current==="calculations"){c.innerHTML=calcView();return}
+ if(current==="builder"){c.innerHTML=builderView();return}
+ let titles={circuits:"مكتبة الدوائر الكهربائية",plc:"مكتبة PLC",motors:"مكتبة المحركات",sensors:"مكتبة الحساسات"};
+ let intros={circuits:"دوائر تشغيل وتحكم وحماية. اختر الدائرة لعرض التفاصيل وملاحظات التوصيل.",plc:"مبادئ PLC، مخططات Ladder، I/O، وتطبيقات عملية.",motors:"أنواع المحركات، بياناتها، طرق تشغيلها وحمايتها.",sensors:"أنواع الحساسات الصناعية، مبدأ عملها، التوصيل والتطبيقات."};
+ let items=data[current]||[];
+ c.innerHTML=`<div class="hero"><h2>${titles[current]}</h2><p>${intros[current]}</p></div><div class="grid">${items.map((x,i)=>`<div class="card" onclick="openDetail('${current}',${i})"><div class="ico">${x[0]}</div><h3>${x[1]}</h3><p>${x[2]}</p><span class="badge">عرض التفاصيل ←</span></div>`).join("")}</div>`;
+}
+function diagram(type,i){
+ if(type==="circuits"){
+  if(i===0)return `<svg viewBox="0 0 760 420" width="100%" style="background:#f8fafc;border-radius:14px"><g stroke="#172b43" stroke-width="3" fill="none"><path d="M100 55 V340 M220 55 V340 M340 55 V340"/><path d="M100 95 H220 M100 150 H220 M100 205 H220"/><path d="M220 95 H340 M220 150 H340 M220 205 H340"/><rect x="150" y="105" width="60" height="90" rx="8"/><rect x="285" y="105" width="55" height="90" rx="8"/><path d="M100 340 H340"/><path d="M420 65 V180 H500 V280 H600 V340 H420"/><path d="M500 180 V230"/><circle cx="500" cy="240" r="12"/><path d="M500 252 V280"/><path d="M420 100 H470"/><rect x="470" y="80" width="70" height="40" rx="6"/><rect x="470" y="140" width="70" height="40" rx="6"/><path d="M470 100 H420 V280 H500"/><path d="M540 100 H600 V340"/></g><g fill="#172b43" font-size="20" font-family="Arial"><text x="105" y="35">L1</text><text x="225" y="35">L2</text><text x="345" y="35">L3</text><text x="175" y="155" text-anchor="middle">QF</text><text x="312" y="155" text-anchor="middle">KM</text><text x="500" y="105" text-anchor="middle">START</text><text x="500" y="165" text-anchor="middle">STOP</text><text x="610" y="340">M</text><text x="400" y="390">DOL – رسم توضيحي مبسط</text></g></svg>`;
+  if(i===1)return `<svg viewBox="0 0 760 360" width="100%" style="background:#f8fafc;border-radius:14px"><g stroke="#172b43" stroke-width="3" fill="none"><path d="M90 60 V300 M180 60 V300 M270 60 V300"/><rect x="120" y="95" width="100" height="70" rx="9"/><rect x="120" y="195" width="100" height="70" rx="9"/><path d="M90 130 H120 M220 130 H270 M90 230 H120 M220 230 H270"/><path d="M270 130 H380 V100 H470 V130 H560 V230 H470 V260 H380 V230 H270"/><path d="M380 100 V70 M470 130 V160 M380 230 V200 M470 260 V290"/></g><g fill="#172b43" font-size="18" font-family="Arial"><text x="170" y="135" text-anchor="middle">KM1 FWD</text><text x="170" y="235" text-anchor="middle">KM2 REV</text><text x="390" y="330">Forward / Reverse – Interlock</text></g></svg>`;
+  if(i===2)return `<svg viewBox="0 0 760 380" width="100%" style="background:#f8fafc;border-radius:14px"><g stroke="#172b43" stroke-width="3" fill="none"><path d="M100 70 V310 M210 70 V310 M320 70 V310"/><rect x="150" y="110" width="90" height="60" rx="8"/><rect x="280" y="110" width="90" height="60" rx="8"/><rect x="410" y="110" width="90" height="60" rx="8"/><path d="M100 140 H150 M240 140 H280 M370 140 H410 M500 140 H560"/><rect x="560" y="105" width="100" height="70" rx="8"/><path d="M100 250 H210 H320 H430 H540"/><rect x="210" y="220" width="110" height="60" rx="8"/><rect x="430" y="220" width="110" height="60" rx="8"/></g><g fill="#172b43" font-size="18" font-family="Arial"><text x="195" y="145" text-anchor="middle">Main</text><text x="325" y="145" text-anchor="middle">Star</text><text x="455" y="145" text-anchor="middle">Delta</text><text x="610" y="145" text-anchor="middle">Motor</text><text x="265" y="255" text-anchor="middle">Timer</text><text x="485" y="255" text-anchor="middle">Interlock</text><text x="380" y="340">Star-Delta – illustrative block layout</text></g></svg>`;
+ }
+ if(type==="plc")return `<svg viewBox="0 0 760 360" width="100%" style="background:#f8fafc;border-radius:14px"><g stroke="#172b43" stroke-width="3" fill="none"><path d="M100 60 V300 M660 60 V300"/><path d="M100 120 H220 M290 120 H430 M500 120 H660"/><path d="M220 90 V150 M290 90 V150"/><path d="M430 90 V150 M500 90 V150"/><circle cx="255" cy="120" r="35"/><circle cx="465" cy="120" r="35"/><path d="M100 220 H220 M290 220 H430 M500 220 H660"/><path d="M220 190 V250 M290 190 V250"/><circle cx="255" cy="220" r="35"/><rect x="430" y="185" width="70" height="70" rx="8"/></g><g fill="#172b43" font-size="18" font-family="Arial"><text x="255" y="125" text-anchor="middle">I0.0</text><text x="465" y="125" text-anchor="middle">Q0.0</text><text x="465" y="225" text-anchor="middle">Q0.1</text><text x="380" y="330">Ladder illustration – rung / logic</text></g></svg>`;
+ if(type==="sensors")return `<svg viewBox="0 0 760 320" width="100%" style="background:#f8fafc;border-radius:14px"><g stroke="#172b43" stroke-width="3" fill="none"><rect x="90" y="90" width="140" height="110" rx="18"/><path d="M230 125 H320 M230 165 H320"/><rect x="320" y="70" width="170" height="150" rx="12"/><path d="M490 110 H610 M490 180 H610"/><circle cx="610" cy="110" r="15"/><circle cx="610" cy="180" r="15"/></g><g fill="#172b43" font-size="18" font-family="Arial"><text x="160" y="145" text-anchor="middle">Sensor</text><text x="160" y="175" text-anchor="middle">3-Wire</text><text x="405" y="130" text-anchor="middle">PLC Input</text><text x="405" y="165" text-anchor="middle">24V DC</text><text x="620" y="85">Signal</text><text x="380" y="280">Generic sensor wiring concept – check actual device datasheet</text></g></svg>`;
+ return `<div class="componentlist"><div class="component">Illustrative diagram</div><div class="component">Refer to device documentation</div></div>`;
+}
+function openDetail(type,i){let x=data[type][i];document.getElementById("modalTitle").textContent=x[1];document.getElementById("modalBody").innerHTML=`<p><b>${x[2]}</b></p><h3>رسم / مخطط توضيحي</h3>${diagram(type,i)}<h3>شرح ومكونات</h3><p>${x[3]}</p><h3>مساحة ملاحظات</h3><textarea id="notes" rows="4" placeholder="اكتب ملاحظاتك الخاصة حول هذا الموضوع..."></textarea><p class="small">المخطط المرفق توضيحي أولي وليس مخطط تنفيذ معتمد. سيتم استكمال الرسم التفصيلي، الرموز القياسية، وتحرير التوصيلات ضمن تطوير لاحق.</p><div class="warning">يجب مراجعة مخططات المصنع ومعايير السلامة قبل التطبيق العملي، وفصل الطاقة والتحقق من عدم وجود جهد.</div>`;document.getElementById("modal").classList.add("open")}
+function closeModal(){document.getElementById("modal").classList.remove("open")}
+function calcView(){return `<div class="hero"><h2>الحسابات الكهربائية</h2><p>حاسبات مبدئية للأحمال الكهربائية. أدخل القيم للحصول على نتيجة توضيحية.</p></div>
+<div class="calcbox"><h3>حساب التيار من القدرة</h3><div class="formgrid"><div class="field"><label>القدرة (kW)</label><input id="kw" type="number" min="0" step="any" placeholder="مثلاً 7.5"></div><div class="field"><label>الجهد (V)</label><input id="volt" type="number" min="1" value="400"></div><div class="field"><label>عدد الأطوار</label><select id="phase"><option value="3">3 أطوار</option><option value="1">طور واحد</option></select></div><div class="field"><label>معامل القدرة PF</label><input id="pf" type="number" min="0.01" max="1" step="0.01" value="0.85"></div><div class="field"><label>الكفاءة (η) – اختياري</label><input id="eff" type="number" min="0.01" max="1" step="0.01" value="0.9"></div></div><button class="btn" style="margin-top:14px" onclick="calcCurrent()">احسب التيار</button><div id="currentResult"></div><div class="warning">حساب تقديري: لا يُعد اختياراً نهائياً للقاطع أو الكابل. يلزم مراعاة طريقة التمديد، الحرارة، التجميع، هبوط الجهد، تيار البدء والمعايير المعتمدة.</div></div>
+<div class="calcbox"><h3>تحويل القدرة</h3><div class="formgrid"><div class="field"><label>القيمة</label><input id="hpval" type="number" step="any" placeholder="قيمة"></div><div class="field"><label>تحويل</label><select id="conversion"><option value="hpkw">HP إلى kW</option><option value="kwhp">kW إلى HP</option><option value="wkw">W إلى kW</option><option value="kww">kW إلى W</option></select></div></div><button class="btn" style="margin-top:14px" onclick="convertPower()">تحويل</button><div id="convertResult"></div></div>
+<div class="calcbox"><h3>هبوط الجهد – تقدير مبسط</h3><div class="formgrid"><div class="field"><label>تيار الحمل (A)</label><input id="dropI" type="number" step="any"></div><div class="field"><label>طول المسار باتجاه واحد (m)</label><input id="dropL" type="number" step="any"></div><div class="field"><label>مقطع النحاس (mm²)</label><input id="dropS" type="number" step="any"></div><div class="field"><label>الجهد (V)</label><input id="dropV" type="number" value="400"></div><div class="field"><label>النظام</label><select id="dropPhase"><option value="3">ثلاثي الطور</option><option value="1">أحادي الطور</option></select></div></div><button class="btn" style="margin-top:14px" onclick="calcDrop()">احسب هبوط الجهد</button><div id="dropResult"></div><div class="warning">تقدير مقاومي تقريبي باستخدام مقاومة النحاس 0.0175 Ω·mm²/m؛ لا يأخذ reactance أو درجة الحرارة أو ظروف التركيب بالحسبان.</div></div>`}
+function calcCurrent(){let kw=+document.getElementById("kw").value,v=+document.getElementById("volt").value,p=+document.getElementById("pf").value,e=+document.getElementById("eff").value,n=+document.getElementById("phase").value;if(!(kw>0&&v>0&&p>0&&p<=1&&e>0&&e<=1)){document.getElementById("currentResult").innerHTML='<div class="result">تحقق من القيم المدخلة.</div>';return}let a=n===3?kw*1000/(Math.sqrt(3)*v*p*e):kw*1000/(v*p*e);document.getElementById("currentResult").innerHTML=`<div class="result">التيار التقريبي: ${a.toFixed(2)} A</div>`}
+function convertPower(){let val=+document.getElementById("hpval").value,mode=document.getElementById("conversion").value;if(!Number.isFinite(val)){return}let result=mode==="hpkw"?val*.746:mode==="kwhp"?val/0.746:mode==="wkw"?val/1000:val*1000,unit=mode==="hpkw"||mode==="wkw"?"kW":"HP أو W";document.getElementById("convertResult").innerHTML=`<div class="result">النتيجة: ${result.toFixed(4)} ${unit}</div>`}
+function calcDrop(){let I=+document.getElementById("dropI").value,L=+document.getElementById("dropL").value,S=+document.getElementById("dropS").value,V=+document.getElementById("dropV").value,n=+document.getElementById("dropPhase").value;if(!(I>0&&L>0&&S>0&&V>0)){document.getElementById("dropResult").innerHTML='<div class="result">تحقق من القيم.</div>';return}let d=n===3?Math.sqrt(3)*.0175*L*I/S:2*.0175*L*I/S;document.getElementById("dropResult").innerHTML=`<div class="result">هبوط الجهد التقديري: ${d.toFixed(2)} V<br>النسبة: ${(d/V*100).toFixed(2)}%</div>`}
+let parts=[];
+function builderView(){return `<div class="hero"><h2>Panel Builder | بناء تابلوه</h2><p>أضف العناصر إلى قائمة مكونات مشروع التابلوه. هذه النسخة الأولية قائمة مكونات وليست محرر رسم وتوصيل بعد.</p></div><div class="builder"><div class="formgrid"><div class="field"><label>العنصر</label><select id="part"><option>قاطع Circuit Breaker</option><option>كونتاكتور Contactor</option><option>Overload Relay</option><option>PLC</option><option>Relay</option><option>Timer</option><option>Terminal Block</option><option>VFD</option><option>Soft Starter</option><option>Power Supply 24VDC</option><option>Push Button</option><option>Sensor</option><option>Motor</option></select></div><div class="field"><label>الكمية</label><input id="qty" type="number" value="1" min="1"></div><div class="field"><label>ملاحظة / رقم / وصف</label><input id="desc" placeholder="مثلاً: 18.5kW، 24VDC"></div></div><button class="btn" style="margin-top:14px" onclick="addPart()">+ أضف إلى التابلوه</button><button class="btn secondary" style="margin-top:14px" onclick="clearParts()">مسح القائمة</button><div class="section-title"><h2>قائمة العناصر</h2><span class="small" id="count"></span></div><div id="partslist"></div></div>`}
+function addPart(){let name=document.getElementById("part").value,qty=Math.max(1,parseInt(document.getElementById("qty").value)||1),desc=document.getElementById("desc").value;parts.push({name,qty,desc});drawParts()}
+function drawParts(){let el=document.getElementById("partslist");if(!el)return;el.innerHTML=parts.length?parts.map((p,i)=>`<div class="listrow"><div><b>${p.name}</b><div class="small">${p.desc||"—"} • كمية: ${p.qty}</div></div><button class="btn danger" onclick="removePart(${i})">حذف</button></div>`).join(""):"<p class='small'>لم تتم إضافة عناصر بعد.</p>";let count=document.getElementById("count");if(count)count.textContent=parts.length+" عناصر"}
+function removePart(i){parts.splice(i,1);drawParts()}function clearParts(){parts=[];drawParts()}
+function searchItems(){let q=document.getElementById("search").value.trim().toLowerCase();if(!q){render();return}let matches=[];for(let group in data){data[group].forEach((x,i)=>{if(x.join(" ").toLowerCase().includes(q))matches.push({group,i,x})})}let c=document.getElementById("content");c.innerHTML=`<div class="hero"><h2>نتائج البحث</h2><p>البحث في المكتبات الأساسية</p></div>`+(matches.length?`<div class="grid">${matches.map(m=>`<div class="card" onclick="openDetail('${m.group}',${m.i})"><div class="ico">${m.x[0]}</div><h3>${m.x[1]}</h3><p>${m.x[2]}</p><span class="badge">فتح التفاصيل</span></div>`).join("")}</div>`:"<p>لا توجد نتائج مطابقة.")}
+function clearSearch(){document.getElementById("search").value="";render()}
+render();
+</script>
+</body>
+</html>
